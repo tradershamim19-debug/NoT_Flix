@@ -4,7 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a0418">
-<title>Creative Designer Portfolio</title>
+<title>NoT_Flix</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABVElEQVR4nO2ZMWpCQRRFZ0RsgmWaEIlgIFj9QmIKwYUEQvaQhWQPbiTF76KmsJIQBEPExlJsRDA7eEPyhKPOPe3zjcfDgB+NX+OwDwaPT01rHIbvc3PefbD3U3jPT+1X/qZzfigALUCjALQAjQLQAjQx9RyQ4mWwNuevz3VzXnRX5nwyvDTnH1cNc95Z/pjz7G+AAtACNApAC9AoAC1AE8dvvueAUyf7G6AAtACNAtACNApAC9DE+3bTfA6o1armAdvtzpyn9lN4z0/tZ38DFIAWoFEAWoBGAWgBGt+XdAhhNJ2b815xe9TnZ38DFIAWoFEAWoBGAWgBmhiC/hfIGgWgBWgUgBagUQBagKZa3N2YL5h8frveYFGWrv3rft+1n/p82d8ABaAFaBSAFqBRAFqAJi7K0vV7wEWrdSiXf7GZzVz72d8ABaAFaBSAFqBRAFqA5hfsOTkWTfHffAAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABVElEQVR4nO2ZMWpCQRRFZ0RsgmWaEIlgIFj9QmIKwYUEQvaQhWQPbiTF76KmsJIQBEPExlJsRDA7eEPyhKPOPe3zjcfDgB+NX+OwDwaPT01rHIbvc3PefbD3U3jPT+1X/qZzfigALUCjALQAjQLQAjQx9RyQ4mWwNuevz3VzXnRX5nwyvDTnH1cNc95Z/pjz7G+AAtACNApAC9AoAC1AE8dvvueAUyf7G6AAtACNAtACNApAC9DE+3bTfA6o1armAdvtzpyn9lN4z0/tZ38DFIAWoFEAWoBGAWgBGt+XdAhhNJ2b815xe9TnZ38DFIAWoFEAWoBGAWgBmhiC/hfIGgWgBWgUgBagUQBagKZa3N2YL5h8frveYFGWrv3rft+1n/p82d8ABaAFaBSAFqBRAFqAJi7K0vV7wEWrdSiXf7GZzVz72d8ABaAFaBSAFqBRAFqA5hfsOTkWTfHffAAAAABJRU5ErkJggg==">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@400..800&family=Plus+Jakarta+Sans:wght@500..800&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0a0418;--card:#160a30;--line:#33206a;--text:#f6f0ff;--mute:#b9aadf;--p1:#6d28d9;--p2:#a855f7;--p3:#c026d3;
@@ -14,19 +16,19 @@ html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 body{background:radial-gradient(900px 520px at 10% -5%,#2b1066 0,transparent 60%),radial-gradient(800px 500px at 100% 55%,#3a0e66 0,transparent 55%),var(--bg);color:var(--text);font-family:'Mulish',system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
 h1,h2,.pill,.btn{font-family:'Plus Jakarta Sans',system-ui,sans-serif}
 .glow{position:fixed;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(168,85,247,.32),transparent 65%);pointer-events:none;transform:translate(-50%,-50%);left:50%;top:30%;transition:left .3s,top .3s;z-index:0}
-main{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:16px 16px 70px}
-.hero{position:relative;overflow:hidden;border-radius:32px;height:min(92vh,720px);min-height:600px;border:1px solid var(--line);background:#12062b url(__BG__) center/cover;box-shadow:0 40px 90px -40px var(--p1)}
+main{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 16px 70px}
+.hero{position:relative;overflow:hidden;border-radius:0 0 36px 36px;width:100vw;margin-left:calc(50% - 50vw);height:100vh;height:100svh;min-height:560px;border:1px solid var(--line);background:#12062b url(__BG__) center/cover;box-shadow:0 40px 90px -40px var(--p1)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,4,24,.15),rgba(10,4,24,.05) 40%,rgba(10,4,24,.78));pointer-events:none}
 .hero>*{position:absolute;z-index:2}
-h1{left:6%;top:9%;font-size:clamp(3rem,10vw,6.6rem);line-height:1;letter-spacing:-.035em;font-weight:800;text-shadow:0 8px 40px rgba(60,10,120,.6)}
-.char{left:50%;bottom:-2%;height:88%;transform:translateX(-50%);animation:float 5s ease-in-out infinite;filter:drop-shadow(0 30px 40px rgba(20,0,50,.7)) drop-shadow(0 0 40px rgba(168,85,247,.35))}
-.tag{right:6%;bottom:12%;width:min(300px,34%)}
-.tag strong{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:1.25rem;line-height:1.3}
-.tag hr{width:40px;border:0;height:2px;background:#e9d5ff;margin:14px 0}
-.tag p{color:var(--mute);font-size:.95rem;line-height:1.55}
-@media(max-width:760px){.hero{height:auto;min-height:0;aspect-ratio:9/16;max-height:760px}h1{top:6%}.char{height:60%;bottom:20%}.tag{left:8%;right:8%;width:auto;bottom:6%}}
-.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
+h1{left:3.5%;top:5%;font-size:clamp(3rem,7.5vw,8rem);line-height:1;letter-spacing:-.035em;font-weight:800;text-shadow:0 8px 40px rgba(60,10,120,.6)}
+.char{left:50%;bottom:11%;height:78%;transform:translateX(-50%);animation:float 5s ease-in-out infinite;filter:drop-shadow(0 30px 40px rgba(20,0,50,.7)) drop-shadow(0 0 40px rgba(168,85,247,.35))}
+.tag{right:4%;bottom:30%;width:min(520px,30%)}
+.tag strong{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1.4rem,2.5vw,2.7rem);line-height:1.25}
+.tag hr{width:clamp(40px,4vw,76px);border:0;height:3px;background:#e9d5ff;margin:clamp(14px,1.6vw,26px) 0}
+.tag p{color:var(--mute);font-size:clamp(.95rem,1.5vw,1.65rem);line-height:1.55}
+@media(max-width:760px){.hero{height:100vh;height:100svh;min-height:0;aspect-ratio:auto;max-height:none;border-radius:0 0 28px 28px}h1{top:4%;left:5%;font-size:clamp(2.6rem,14vw,4.5rem)}.char{height:50%;bottom:24%}.tag{left:8%;right:8%;width:auto;bottom:7%}.tag strong{font-size:1.35rem}.tag p{font-size:1rem}}
+.rv{opacity:0;filter:blur(22px);transform:translateY(50px) scale(.97);transition:opacity 1.3s ease,filter 1.5s ease,transform 1.3s cubic-bezier(.2,.7,.2,1);will-change:filter,opacity,transform}
+.rv.in{opacity:1;filter:none;transform:none;will-change:auto}
 .about{display:grid;gap:22px;margin:90px 4% 0}
 @media(min-width:860px){.about{grid-template-columns:1fr 1fr;gap:60px;align-items:start}}
 h2{font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.03em;line-height:1.1;font-weight:800}
@@ -61,7 +63,7 @@ h2{font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.03em;line-height:1.1;font-w
 .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 14px 13px 26px;border-radius:999px;background:rgba(25,5,55,.55);border:1px solid rgba(255,255,255,.22);color:#fff;text-decoration:none;font-weight:700;transition:.3s}
 .btn b{width:30px;height:30px;border-radius:50%;background:#f6f0ff;color:#3b0f88;display:grid;place-items:center;font-size:.9rem;transition:transform .3s}
 .btn:hover{transform:translateY(-5px);background:rgba(25,5,55,.85)}.btn:hover b{transform:rotate(45deg)}
-@keyframes float{50%{transform:translateX(-50%) translateY(-16px)}}
+@keyframes float{50%{transform:translateX(-50%) translateY(-36px)}}
 @keyframes scroll{to{transform:translateX(-50%)}}
 @keyframes pulse{50%{opacity:.4;transform:scale(.7)}}
 @keyframes shift{50%{background-position:100% 50%}}
@@ -145,9 +147,9 @@ html.hc,html.hc *{cursor:none!important}
 @media(max-width:600px){.cta{padding:38px 14px 30px;margin-top:60px;border-radius:30px}.cta h2{font-size:1.7rem;margin-bottom:10px}.csub{font-size:.88rem;margin-bottom:20px}.accs{gap:10px}.acc{flex:1 1 100%;max-width:250px;padding:12px 12px 14px;border-radius:18px;gap:2px}.acc small{font-size:.62rem;letter-spacing:.16em}.acc strong{font-size:.98rem}.acc .btn{margin-top:8px;padding:7px 7px 7px 16px;font-size:.76rem;gap:8px}.acc .btn b{width:22px;height:22px;font-size:.7rem}}
 
 /* hero entrance */
-.hero.rv{opacity:1;transform:none;transition:none}
+.hero.rv{opacity:1;filter:none;transform:none;transition:none}
 #h1{animation:heroL 1.3s cubic-bezier(.2,.7,.2,1) .15s both}
-.char{animation:charIn 1.5s cubic-bezier(.2,.7,.2,1) both,float 6s ease-in-out 1.5s infinite}
+.char{animation:charIn 1.5s cubic-bezier(.2,.7,.2,1) both,float 3.6s ease-in-out 1.5s infinite}
 .tag strong{animation:heroR 1.1s cubic-bezier(.2,.7,.2,1) .7s both}
 .tag hr{transform-origin:left;animation:heroLine .9s ease 1.05s both}
 .tag p{animation:heroR 1.1s cubic-bezier(.2,.7,.2,1) 1.2s both}
